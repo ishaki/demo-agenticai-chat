@@ -1,0 +1,48 @@
+# Chainlit Configuration for PR Agent
+# Professional and Simple UI Theme
+
+[UI]
+# App name and description
+name = "PR Agent"
+description = "AI-Powered Purchase Requisition Assistant"
+
+# Theme colors
+theme = "light"
+primary_color = "#2563eb"
+background_color = "#ffffff"
+font_family = "Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+
+# Branding
+show_readme_as_default = true
+hide_cot = false
+default_collapse_content = false
+default_expand_messages = true
+
+# Chat settings
+chatbot_name = "PR Assistant"
+chatbot_avatar = "public/logo_light.png"
+user_avatar = "👤"
+
+# UI elements
+show_prev_next_buttons = true
+enable_telemetry = false
+
+[Features]
+# Enable/disable features
+prompt_authoring = false
+unsafe_allow_html = true  # Enable HTML rendering for styled messages
+
+[Auth]
+# Authentication settings (if needed)
+# enable = false
+
+[Header]
+# Custom header
+title = "PR Agent"
+subtitle = "Purchase Requisition Assistant"
+
+[Footer]
+# Custom footer
+show_chainlit_branding = false
+show_github = false
+

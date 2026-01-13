@@ -1,0 +1,39 @@
+# Core AI Framework
+langgraph>=0.2.45
+langchain>=0.3.7
+langchain-core>=0.3.15
+langchain-community>=0.3.5
+
+# LLM Providers
+openai>=1.50.0
+anthropic>=0.39.0
+google-genai>=0.1.0
+
+# Database
+pyodbc>=5.2.0
+sqlalchemy>=2.0,<2.0.36  # langchain-community requires <2.0.36
+python-dotenv>=1.0.0
+
+# UI Framework (Chainlit recommended for agent apps)
+chainlit>=1.4.0
+# streamlit>=1.40.0  # Alternative UI option
+
+# Testing
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
+pytest-cov>=6.0.0
+
+# Utilities
+pydantic>=2.11.0,<3.0
+pydantic-settings>=2.10.1,<3.0
+numpy>=2.1.0
+uvicorn>=0.31.1
+
+# Logging and Monitoring
+loguru>=0.7.0
+
+# Email
+email-validator>=2.0.0
+
+# Optional: Advanced fuzzy matching
+rapidfuzz>=3.10.0

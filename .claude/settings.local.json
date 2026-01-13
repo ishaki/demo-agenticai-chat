@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python run_app.py:*)",
+      "Bash(pip install:*)",
+      "Bash(timeout 5 type:*)",
+      "Bash(timeout 3 ping:*)",
+      "Bash(timeout 5 ping:*)",
+      "Bash(python:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "WebSearch"
+    ]
+  }
+}
